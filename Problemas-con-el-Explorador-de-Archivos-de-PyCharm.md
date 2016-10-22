@@ -1,0 +1,1 @@
+* [Issue with project explorer in Pycharm](http://stackoverflow.com/questions/36243555/issue-with-project-explorer-in-pycharm) - StackOverflow

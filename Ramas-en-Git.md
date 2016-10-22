@@ -1,0 +1,58 @@
+## Conocer ramas descargadas
+```
+$ git branch -r
+```
+
+## Crear nueva rama
+1. Ir a la rama `development`
+ ```
+$ git checkout development
+```
+
+1. Crear la rama de la Historia de usuario e ir a ella
+ ```
+$ git checkout -b HU000 development
+```
+
+1. Realizar push a la rama
+ ```
+$ git push --set-upstream origin HU000
+```
+
+Si presenta problemas con el manejo de ramas, se recomienda descargar el repositorio nuevamente
+
+## Actualizar branch con últimos cambios de la rama *development*
+1. Ir a la rama en la que se está trabajando
+ ```
+$ git checkout [nombreBranch]
+```
+
+1. Obtener los cambios de la rama **development** a la rama deseada
+ ```
+$ git merge development
+```
+
+## Cambiar nombre de la rama
+Ten en c
+Keep in mind you must push with `HEAD`, otherwise you'll create a new branch
+ ```
+$ git branch -m [new_branch_Name]
+$ git push origin HEAD:[new_branch_Name]
+```
+
+## Eliminar rama
+### Online
+Ubicarse en otra rama primero, de lo contrario, remover la rama local también
+You should be in another branch, otherwise, you should remove local too.
+```
+$ git push origin --delete [branch_Name]
+```
+
+### Local
+Cambiar a otra rama y digitar:
+```
+$ git branch -d [branch_Name]
+```
+
+## Referencias
+[Merging vs. Rebasing](https://www.atlassian.com/git/tutorials/merging-vs-rebasing/conceptual-overview#the-golden-rule-of-rebasing) - Atlassian

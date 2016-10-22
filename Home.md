@@ -1,1 +1,36 @@
-Welcome to the borderlandsoft201620 wiki!
+[![](https://firebasestorage.googleapis.com/v0/b/github-739cb.appspot.com/o/SonidosLibres%2FIcon-name.png?alt=media&token=c151d542-4c24-401b-a822-74a46870e154)](Home)
+
+## Sistema Operativo
+- [[Variables de Entorno]]
+
+## Git 
+- [[Obtener últimos cambios]]
+- [[Ramas en Git]]
+
+## Phyton
+- [[Instalación y Configuración de Python]]
+
+## Django
+- [[Instalación del Proyecto]]
+- [[Ejecución Local del Sitio]]
+- [[Configuración de la base de datos]]
+- [[Otras acciones en Django]]
+
+## Heroku
+- [[Instalación y Configuración de Heroku]]
+- [[Configurando la base de datos en Heroku]]
+- [[Despliegue en Heroku]]
+- [[Apuntar a otra app de Heroku]]
+- [[Variables de Entorno en Heroku]]
+- [[Acciones útiles en Heroku]]
+
+## PyCharm
+- [[Ejecución Local del Sitio - PyCharm]]
+- [[Problemas con el Explorador de Archivos de PyCharm]]
+
+## Frontend
+- [[Instalación de Dependencias Node.js]]
+- [[Manejo de las hojas de estilo]]
+
+## JIRA
+- [[Acceso al servidor de JIRA]]
