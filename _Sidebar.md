@@ -6,6 +6,7 @@
 ## Git 
 - [[Obtener últimos cambios]]
 - [[Ramas en Git]]
+- [[Migración de repositorio]]
 
 ## Phyton
 - [[Instalación y Configuración de Python]]
