@@ -1,8 +1,7 @@
 # Contenido
 - [Conocer ramas descargadas](#conocer-ramas-descargadas)
 - [Crear nueva rama](#crear-nueva-rama)
-- [Actualizar branch con últimos cambios de la rama *development*](#actualizar-branch-con-%C3%BAltimos-cambios-de-la-rama-
-development)
+- [Actualizar branch con últimos cambios de la rama *development*](#actualizar-branch-con-%C3%BAltimos-cambios-de-la-rama-development)
 - [Cambiar nombre de la rama](#cambiar-nombre-de-la-rama)
 - [Eliminar rama](#eliminar-rama)
 - [Referencias](#referencias)
