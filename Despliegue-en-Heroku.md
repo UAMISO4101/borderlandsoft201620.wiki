@@ -2,8 +2,7 @@
 
  ![](https://firebasestorage.googleapis.com/v0/b/github-739cb.appspot.com/o/SonidosLibres%2FHeroku_01.jpg?alt=media&token=a5b80d9e-610b-4b8a-b917-5eff1bb56027)
 
-1. Agregar la variables como la imagen inferior
-1. Agregar los *buildpacks* como se encuentra en la imagen inferior
+1. Agregar la variables y *buildpacks* como se encuentra en la imagen inferior (No es necesario agregar las variables `POSTEGRES_PASSWORD` y `POSTGRES_USER`)
  * El valor de la variable `DJANGO_SETTINGS_MODULE` es **SonidosLibres.settings.prod**
 
  ![](https://firebasestorage.googleapis.com/v0/b/github-739cb.appspot.com/o/SonidosLibres%2FHeroku_02.jpg?alt=media&token=c19f49dc-fcf9-487a-b112-aaa2a2c5473b)
