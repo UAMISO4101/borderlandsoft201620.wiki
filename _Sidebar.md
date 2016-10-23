@@ -37,4 +37,4 @@
 - [[Acceso al servidor de JIRA]]
 
 ## REST
-- [[Recursos API]]
+- [[Recursos REST]]
