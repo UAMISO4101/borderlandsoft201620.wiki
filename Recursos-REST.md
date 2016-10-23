@@ -8,3 +8,5 @@
 | Donaciones | http://ip_servidor:puerto/api/donaciones/| http://ip_servidor:puerto/api/artistas/?format=json |
 | Users      | http://ip_servidor:puerto/api/users/     | http://ip_servidor:puerto/api/users/?format=json |
 | Albums     | http://ip_servidor:puerto/albums/        |http://ip_servidor:puerto/api/albums/?format=json |
+| Albums     | http://ip_servidor:puerto/albums/        |http://ip_servidor:puerto/api/albums/?format=json |
+| Permissions| http://ip_servidor:puerto/permissions/   |http://ip_servidor:puerto/api/permissions/?format=json |
