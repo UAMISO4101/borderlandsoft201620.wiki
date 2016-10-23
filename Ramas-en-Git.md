@@ -4,6 +4,7 @@
 - [Actualizar branch con últimos cambios de la rama *development*](#actualizar-branch-con-%C3%BAltimos-cambios-de-la-rama-development)
 - [Cambiar nombre de la rama](#cambiar-nombre-de-la-rama)
 - [Eliminar rama](#eliminar-rama)
+- [Quitar referencias de ramas antiguas](#quitar-referencias-de-ramas-antiguas)
 - [Referencias](#referencias)
 
 ## Conocer ramas descargadas
@@ -59,6 +60,18 @@ $ git push origin --delete [branch_Name]
 Cambiar a otra rama y digitar:
 ```
 $ git branch -d [branch_Name]
+```
+
+## Quitar referencias de ramas antiguas
+1. Realice un pull con sus commits pendientes y luego Ubíquece en la rama `master` y ejecutar lo siguiente:
+ ```
+$ git remote prune origin
+$ git branch --merged | egrep -v "(^\*|master|dev)" | xargs git branch -d
+```
+
+1. Verifique que se hayan quitado
+ ```
+$ git branch -a
 ```
 
 ## Referencias
