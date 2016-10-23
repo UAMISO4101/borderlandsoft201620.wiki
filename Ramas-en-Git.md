@@ -1,3 +1,6 @@
+- [Conocer ramas descargadas](#Conocer ramas descargadas)
+- [aa](# Eliminar rama)
+
 ## Conocer ramas descargadas
 ```
 $ git branch -r
