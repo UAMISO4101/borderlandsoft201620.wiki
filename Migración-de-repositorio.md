@@ -16,6 +16,11 @@ $ git remote set-url origin https://github.com/UAMISO4101/borderlandsoft201620.g
 $ git remote -v
 ```
 
+Las únicas que deben aparecer son `heroku` y `origin`, si ve algun otro, puede eliminar esa referencia con el siguiente comando:
+```
+$ git remote rm nombreRepositorioViejo
+```
+
 ## Referencias
 - [Duplicating a repository](https://help.github.com/articles/duplicating-a-repository/) - GitHub Help
 - [Changing a remote's URL](https://help.github.com/articles/changing-a-remote-s-url/) - GitHub Help
