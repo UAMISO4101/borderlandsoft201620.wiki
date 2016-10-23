@@ -1,5 +1,11 @@
-- [Conocer ramas descargadas](#Conocer ramas descargadas)
-- [aa](# Eliminar rama)
+# Contenido
+- [Conocer ramas descargadas](#conocer-ramas-descargadas)
+- [Crear nueva rama](#crear-nueva-rama)
+- [Actualizar branch con últimos cambios de la rama *development*](#actualizar-branch-con-%C3%BAltimos-cambios-de-la-rama-
+development)
+- [Cambiar nombre de la rama](#cambiar-nombre-de-la-rama)
+- [Eliminar rama](#eliminar-rama)
+- [Referencias](#referencias)
 
 ## Conocer ramas descargadas
 ```
@@ -36,8 +42,7 @@ $ git merge development
 ```
 
 ## Cambiar nombre de la rama
-Ten en c
-Keep in mind you must push with `HEAD`, otherwise you'll create a new branch
+Ten en cuenta que el push se debe hacer con el nombre de la misma rama padre, de lo contrario se creará una nueva rama
  ```
 $ git branch -m [new_branch_Name]
 $ git push origin HEAD:[new_branch_Name]
