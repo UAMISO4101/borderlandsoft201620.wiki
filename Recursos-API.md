@@ -1,5 +1,4 @@
-## Configuración de [Pulse Secure](https://www.pulsesecure.net/)
-### Instalación
+### Recursos REST ApI y JSON
 
 | RECURSO        | API           | JSON  |
 | ------------- |:-------------:| -----:|
