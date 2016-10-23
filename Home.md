@@ -7,6 +7,7 @@
 - [[Obtener últimos cambios]]
 - [[Ramas en Git]]
 - [[Migración de repositorio]]
+- [[Manejo de Repositorios Remotos]]
 
 ## Phyton
 - [[Instalación y Configuración de Python]]
