@@ -29,7 +29,7 @@ $ python manage.py createsuperuser --username admin --email admin@sonidoslibres.
 
 ## Crear un _fixture_ de una base de datos poblada
 ```
-$ python manage.py dumpdata --settings=SonidosLibres.settings.common > nombreArchivoDestino.json
+$ python manage.py dumpdata --settings=SonidosLibres.settings.common > SonidosLibres/fixtures/nombreArchivoDestino.json
 ```
 
 ## Proveer información inicial para los modelos
