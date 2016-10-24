@@ -1,3 +1,16 @@
+## Volver base de datos a Estado de fábrica
+
+1. Eliminar el archivo `db.sqlite3` o las tablas de la base de datos en Postgres
+1. Correr las migraciones especificando el archivo de configuración
+ ```
+ $ python manage.py migrate --settings=SonidosLibres.settings.dev
+ ```
+
+1. Poblar la base de datos con los *fixtures* creados
+ ```
+$ python manage.py loaddata SonidosLibres/fixtures/init.json --settings=SonidosLibres.settings.dev
+```
+
 ## Nueva base de datos
 1. Crear las tablas de Django especificando el archivo de configuración que se seleccione. Dependiendo del archivo, puede que sea necesario agregar variables de entorno en el sistema operativo
  ```
@@ -15,7 +28,6 @@ $ python manage.py createsuperuser
 $ python manage.py createsuperuser --username admin --email admin@sonidoslibres.com --settings=SonidosLibres.settings.jorge
 ```
 
-
 ## Actualizar el modelo de la base de datos
 1. Crear el archivo de migración
  ```
@@ -29,7 +41,7 @@ $ python manage.py createsuperuser --username admin --email admin@sonidoslibres.
 
 ## Crear un _fixture_ de una base de datos poblada
 ```
-$ python manage.py dumpdata --settings=SonidosLibres.settings.common > SonidosLibres/fixtures/nombreArchivoDestino.json
+$ python manage.py dumpdata -e contenttypes -e admin -e auth.Permission --natural-foreign --indent=2 --settings=SonidosLibres.settings.jorge > SonidosLibres/fixtures/init.json
 ```
 
 ## Proveer información inicial para los modelos
