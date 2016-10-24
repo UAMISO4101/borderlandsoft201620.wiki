@@ -64,3 +64,4 @@ $ python manage.py loaddata archivojson.json
 ## Referencias
 - [Providing initial data for models](https://docs.djangoproject.com/en/1.10/howto/initial-data/) - Django
 - [django-admin and manage.py | loaddata](https://docs.djangoproject.com/en/1.10/ref/django-admin/#django-admin-loaddata) - Django
+- [How to create a fixture file](http://stackoverflow.com/questions/6153113/how-to-create-a-fixture-file) - Stack Overflow
