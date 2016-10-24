@@ -27,6 +27,11 @@ $ python manage.py createsuperuser --username admin --email admin@sonidoslibres.
  $ python manage.py migrate
  ```
 
+## Crear un _fixture_ de una base de datos poblada
+```
+$ python manage.py dumpdata --settings=SonidosLibres.settings.common > nombreArchivoDestino.json
+```
+
 ## Proveer información inicial para los modelos
 1. Crear carpeta `fixtures` dentro de la aplicación, y crear un arhivo Json del modelo con la siguiente estructura:
 
