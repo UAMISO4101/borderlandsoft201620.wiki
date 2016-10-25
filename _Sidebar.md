@@ -17,6 +17,7 @@
 - [[Ejecución Local del Sitio]]
 - [[Configuración de la base de datos]]
 - [[Otras acciones en Django]]
+- [[Pruebas unitarias]]
 
 ## Heroku
 - [[Instalación y Configuración de Heroku]]
