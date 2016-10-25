@@ -9,7 +9,7 @@ $ python manage.py test contenido.tests.HU028_test.ContenidoTests.unlike_test_vi
 * Si la prueba es exitosa el resultado sera el siguiente
 
  ```
-Creating test database for alias 'default'...
+$ Creating test database for alias 'default'...
 .
 ----------------------------------------------------------------------
 Ran 1 test in 0.397s
