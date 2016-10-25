@@ -31,12 +31,12 @@ $ python manage.py createsuperuser --username admin --email admin@sonidoslibres.
 ## Actualizar el modelo de la base de datos
 1. Crear el archivo de migración
  ```
- $ python manage.py makemigrations AppName
+ $ python manage.py makemigrations AppName --settings=SonidosLibres.settings.jorge
  ```
 
 1. Migrar la base de datos
  ```
- $ python manage.py migrate
+ $ python manage.py migrate --settings=SonidosLibres.settings.jorge
  ```
 
 ## Crear un _fixture_ de una base de datos poblada
