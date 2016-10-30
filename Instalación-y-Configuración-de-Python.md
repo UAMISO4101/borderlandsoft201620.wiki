@@ -18,3 +18,5 @@
  ```
 1. Reiniciar PowerShell (No es necesario volver a ingresar como administrador)
 
+## Manejo de entornos virtuales
+A partir de la versión 3.5, aparte de `virtualenv` está [`pyvenv`](https://docs.python.org/3.5/using/scripts.html#scripts-pyvenv)
