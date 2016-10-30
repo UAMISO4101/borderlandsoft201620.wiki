@@ -38,7 +38,7 @@ $ git checkout [nombreBranch]
 
 1. Obtener los cambios de la rama **development** a la rama deseada
  ```
-$ git merge development
+$ git merge origin/development
 ```
 
 ## Cambiar nombre de la rama
