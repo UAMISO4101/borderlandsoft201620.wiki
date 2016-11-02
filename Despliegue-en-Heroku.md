@@ -19,6 +19,8 @@
  $ git push heroku nombreBranch:master
  ```
 
+1. Si volvió a restaurar la base de datos, revise la sección **Nueva base de datos** del archivo [[Configurando la base de datos en Heroku]]
+
 ## Escalar un dyno
  ```
  $ heroku ps:scale web=1
