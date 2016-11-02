@@ -1,15 +1,22 @@
 ## Nueva base de datos
 1. Agregar el complemento de Postgres a Heroku 
-```
+ ```
 $ heroku addons:add heroku-postgresql
 ```
 
 1. Ejecutar las migraciones
-```
+ ```
 $ heroku run python manage.py migrate
 ```
 
-1. Crear Super usuario
+1. Ingresar la información
+**A través de un *fixture***
+```
+$ heroku run python manage.py loaddata SonidosLibres/fixtures/init.json
+```
+
+**Desde cero**
+Crear Super usuario
  * Especificando manualmente el usuario, correo y contraseña
  ```
 $ heroku run python manage.py createsuperuser
