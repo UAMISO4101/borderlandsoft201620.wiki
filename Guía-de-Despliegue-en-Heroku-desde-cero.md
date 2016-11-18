@@ -30,10 +30,6 @@ Si el comando no es reconocido, pruebe iniciando una nueva instancia de una CLI,
  ```
  $ heroku login
  ```
- La respuesta debe ser 
- ```
- Logged in as correo@dominio.com
- ```
 
 1. Cree la aplicación en su cuenta de Heroku:
  ```
@@ -41,15 +37,26 @@ Si el comando no es reconocido, pruebe iniciando una nueva instancia de una CLI,
  ```
 
 1. Asegúrese que la aplicación seleccionada es la que acabó de crear
-```
-$ heroku git:remote -a sonidoslibresg6-porg2
-```
+ ```
+ $ heroku git:remote -a sonidoslibresg6-porg2
+ ```
 
+1. Agregue los buildpacks de Node.js y Phyton.
+ ```
+ heroku buildpacks:add --index 1 heroku/nodejs --remote heroku
+ heroku buildpacks:add --index 2 heroku/python --remote heroku
+ ```
 
+1. Abra el [archivo con las variables de entorno](https://www.dropbox.com/s/6c5b1jebhih4zy9/Sonidos%20Libres%20Grupo%206%20-%20Variables%20de%20Entorno.txt?dl=0) y copie y ejecute cada comando.
 
-## Repositorio
+## FAQ
 
-1. Cambie la rama activa a la rama 
+- **Los buildpacks quedaron en diferente orden ¿Cómo hago para cambiar el orden?**
+ <br>Ejecute los siguientes comando, y vuelva a ingresarlos
+  ```
+  $ heroku buildpacks:remove heroku/nodejs
+  $ heroku buildpacks:remove heroku/python
+ ```
 
-
-git rev-parse --abbrev-ref HEAD
+- **El archivo de variables de entorno me pide una contraseña, ¿Cuál es la contraseña?**
+ <br>La contraseña fue enviada por correo electrónico solamente a las personas autorizadas
