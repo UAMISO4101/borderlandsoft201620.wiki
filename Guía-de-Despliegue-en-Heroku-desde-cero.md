@@ -21,10 +21,9 @@ Si el comando no es reconocido, pruebe iniciando una nueva instancia de una CLI,
 
 1. En la CLI navegue a un directorio donde desee clonar el repositorio y ejecute el siguiente comando
  ```
- $ git clone https://github.com/UAMISO4101/borderlandsoft201620.git && cd borderlandsoft201620
+ $ git clone https://github.com/UAMISO4101/borderlandsoft201620.git && cd borderlandsoft201620 && git checkout master
  ```
- De esta forma clonará el repositorio y accederá al directorio principal del repositorio con la rama activa `development` (No es necesario cambiar la rama en la que se encuentra ubicado)
-
+ De esta forma clonará el repositorio y accederá al directorio principal del repositorio con la rama activa `master`.
 
 1. Ingrese sus credenciales de Heroku con en el siguiente comando (Si usa Windows, este paso solo funcionará con la CLI *Command Prompt*)
  ```
@@ -49,6 +48,19 @@ Si el comando no es reconocido, pruebe iniciando una nueva instancia de una CLI,
 
 1. Abra el [archivo con las variables de entorno](https://www.dropbox.com/s/6c5b1jebhih4zy9/Sonidos%20Libres%20Grupo%206%20-%20Variables%20de%20Entorno.txt?dl=0) y copie y ejecute cada comando.
 
+1. Despliegue el repositorio en Heroku
+ ```
+ $ git push heroku master
+ ```
+
+1. Cree una nueva base de datos
+ ```
+ $ heroku addons:add heroku-postgresql
+ $ heroku addons:create heroku-postgresql:hobby-dev
+ ```
+
+1. Descanse 5 minutos mientras se termina el proceso de creación de la base de datos y 
+
 ## FAQ
 
 - **Los buildpacks quedaron en diferente orden ¿Cómo hago para cambiar el orden?**
@@ -60,3 +72,6 @@ Si el comando no es reconocido, pruebe iniciando una nueva instancia de una CLI,
 
 - **El archivo de variables de entorno me pide una contraseña, ¿Cuál es la contraseña?**
  <br>La contraseña fue enviada por correo electrónico solamente a las personas autorizadas
+
+## Referencias
+* [Heroku Postgres](https://devcenter.heroku.com/articles/heroku-postgresql#connecting-in-python) - Heroku 
