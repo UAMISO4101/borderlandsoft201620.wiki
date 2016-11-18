@@ -10,17 +10,17 @@ Si el comando no es reconocido, pruebe iniciando una nueva instancia de una CLI,
 
 ### Heroku Command Line
 1. Abra la [página oficial de descargas](https://devcenter.heroku.com/articles/heroku-command-line#download-and-install) y siga las instrucciones de descarga e instalación dependiendo de su sistema operativo. 
-1. Una vez instalado, verifique que quedó correctamente instalado mostrando la versión instalada de sus complementos en una **Interfaz de línea de comandos (CLI)**. Inicie una y ejecute el siguiente comando:
+1. Una vez instalado, verifique que quedó correctamente instalado mostrando la versión instalada de sus complementos en una CLI. Inicie una y ejecute el siguiente comando:
 
  ```
  $ heroku --version
  ```
 Si el comando no es reconocido, pruebe iniciando una nueva instancia de una CLI, o revise ayuda en línea
 
-## Start
+## Preparación de la Aplicación
 
 1. En la CLI navegue a un directorio donde desee clonar el repositorio y ejecute el siguiente comando
- ```
+ ```bash
  $ git clone https://github.com/UAMISO4101/borderlandsoft201620.git && cd borderlandsoft201620 && git checkout master
  ```
  De esta forma clonará el repositorio y accederá al directorio principal del repositorio con la rama activa `master`.
@@ -48,18 +48,24 @@ Si el comando no es reconocido, pruebe iniciando una nueva instancia de una CLI,
 
 1. Abra el [archivo con las variables de entorno](https://www.dropbox.com/s/6c5b1jebhih4zy9/Sonidos%20Libres%20Grupo%206%20-%20Variables%20de%20Entorno.txt?dl=0) y copie y ejecute cada comando.
 
-1. Despliegue el repositorio en Heroku
+## Despliegue
+
+1. Realice *push* del repositorio en Heroku
  ```
  $ git push heroku master
  ```
 
-1. Cree una nueva base de datos
+1. Ejecute las migraciones
  ```
- $ heroku addons:add heroku-postgresql
- $ heroku addons:create heroku-postgresql:hobby-dev
+ $ heroku run python manage.py migrate
  ```
 
-1. Descanse 5 minutos mientras se termina el proceso de creación de la base de datos y 
+1. Poble la base de datos
+ ```
+ $ heroku run python manage.py loaddata SonidosLibres/fixtures/init.json
+ ```
+
+Y ya está. Si necesitar administrar la base de datos, lo puede hacer a través de la url `/admin` y con las credenciales del super usuario.
 
 ## FAQ
 
@@ -73,5 +79,5 @@ Si el comando no es reconocido, pruebe iniciando una nueva instancia de una CLI,
 - **El archivo de variables de entorno me pide una contraseña, ¿Cuál es la contraseña?**
  <br>La contraseña fue enviada por correo electrónico solamente a las personas autorizadas
 
-## Referencias
-* [Heroku Postgres](https://devcenter.heroku.com/articles/heroku-postgresql#connecting-in-python) - Heroku 
+- **¿Cuáles son las credenciales del super usuario de la base de datos?**
+ <br>Las credenciales fueron enviadas por correo electrónico solamente a las personas autorizadas
