@@ -1,6 +1,16 @@
 ## Volver base de datos a Estado de fábrica
 
-1. Eliminar el archivo `db.sqlite3` o las tablas de la base de datos en Postgres
+### Postgres, MariaDB, SQL Server o MySQL
+Eliminar las tablas de la base de datos
+
+### SQLite
+La forma más facil es eliminando el archivo `db.sqlite3`. En caso que el archivo **no se deje eliminar**, elimine las tablas ejecutando el siguiente script en una CLI:
+ ```SQL
+PRAGMA writable_schema = 1;
+DELETE FROM sqlite_master where type in ('table', 'index', 'trigger');
+PRAGMA writable_schema = 0;
+```
+
 1. Correr las migraciones especificando el archivo de configuración
  ```
  $ python manage.py migrate --settings=SonidosLibres.settings.dev
