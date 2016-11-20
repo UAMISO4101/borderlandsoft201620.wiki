@@ -19,8 +19,9 @@
 - [[Instalación del Proyecto]]
 - [[Ejecución Local del Sitio]]
 - [[Otras acciones en Django]]
-- [[Pruebas unitarias]]<br>
-**Base de Datos**
+- [[Pruebas unitarias]]
+
+## Base de Datos
  - [[Configuración de la base de datos]]
  - [[Devolver base de datos a Estado de fábrica]]
 
