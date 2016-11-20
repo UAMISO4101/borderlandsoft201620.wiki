@@ -42,11 +42,7 @@ $ git merge origin/development
 ```
 
 ## Cambiar nombre de la rama
-Ten en cuenta que el push se debe hacer con el nombre de la misma rama padre, de lo contrario se creará una nueva rama
- ```
-$ git branch -m [new_branch_Name]
-$ git push origin HEAD:[new_branch_Name]
-```
+Seguir este artículo: [Rename a local and remote branch in git](https://multiplestates.wordpress.com/2015/02/05/rename-a-local-and-remote-branch-in-git/)
 
 ## Eliminar rama
 ### Online
