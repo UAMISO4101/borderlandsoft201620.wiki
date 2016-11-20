@@ -1,26 +1,3 @@
-## Volver base de datos a Estado de fábrica
-
-### Postgres, MariaDB, SQL Server o MySQL
-Eliminar las tablas de la base de datos
-
-### SQLite
-La forma más facil es eliminando el archivo `db.sqlite3`. En caso que el archivo **no se deje eliminar**, elimine las tablas ejecutando el siguiente script en una CLI:
- ```SQL
-PRAGMA writable_schema = 1;
-DELETE FROM sqlite_master where type in ('table', 'index', 'trigger');
-PRAGMA writable_schema = 0;
-```
-
-1. Correr las migraciones especificando el archivo de configuración
- ```
- $ python manage.py migrate --settings=SonidosLibres.settings.dev
- ```
-
-1. Poblar la base de datos con los *fixtures* creados
- ```
-$ python manage.py loaddata SonidosLibres/fixtures/init.json --settings=SonidosLibres.settings.dev
-```
-
 ## Nueva base de datos
 1. Crear las tablas de Django especificando el archivo de configuración que se seleccione. Dependiendo del archivo, puede que sea necesario agregar variables de entorno en el sistema operativo
  ```
