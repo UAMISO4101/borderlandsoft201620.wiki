@@ -19,11 +19,10 @@
 - [[Instalación del Proyecto]]
 - [[Ejecución Local del Sitio]]
 - [[Otras acciones en Django]]
-- [[Pruebas unitarias]]
-
-### Base de Datos
-- [[Configuración de la base de datos]]
-- [[Devolver base de datos a Estado de fábrica]]
+- [[Pruebas unitarias]]<br>
+**Base de Datos**
+ - [[Configuración de la base de datos]]
+ - [[Devolver base de datos a Estado de fábrica]]
 
 ## Heroku
 - [[Instalación y Configuración de Heroku]]
