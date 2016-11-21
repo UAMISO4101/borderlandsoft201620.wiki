@@ -46,7 +46,7 @@ Si el comando no es reconocido, pruebe iniciando una nueva instancia de una CLI,
  heroku buildpacks:add --index 2 heroku/python --remote heroku
  ```
 
-1. Abra el [archivo con las variables de entorno](https://www.dropbox.com/s/6c5b1jebhih4zy9/Sonidos%20Libres%20Grupo%206%20-%20Variables%20de%20Entorno.txt?dl=0) y copie y ejecute cada comando.
+1. Abra el [archivo con las variables de entorno](https://www.dropbox.com/s/6c5b1jebhih4zy9/Sonidos%20Libres%20Grupo%206%20-%20Variables%20de%20Entorno.txt?dl=0), copie y ejecute cada comando.
 
 ## Despliegue
 
