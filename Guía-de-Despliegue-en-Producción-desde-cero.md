@@ -83,4 +83,4 @@ Y ya está. Si necesitar administrar la base de datos, lo puede hacer a través 
  <br>Las credenciales fueron enviadas por correo electrónico solamente a las personas autorizadas
 
 - **Al ejecutar el script de población de la base de datos presenta errores**
-<br>Descargue los últimos cambios del repositorio con el comando ```git pull``` y vuelva a ejecutar los pasos de la sección [Despliegue](##Despliegue)
+<br>Descargue los últimos cambios del repositorio con el comando ```git pull``` y vuelva a ejecutar los pasos de la sección [Despliegue](## Despliegue)
