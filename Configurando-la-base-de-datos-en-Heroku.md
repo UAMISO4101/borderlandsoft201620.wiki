@@ -44,4 +44,4 @@ $ heroku run python manage.py migrate
 ```
 
 #### Método 2
-Si el Método 1 no funcionó, intente los pasos de este artíulo [[Reiniciar la base de datos de Heroku]]:
+Si el Método 1 no funcionó, intente los pasos de este artíulo [[Reiniciar la base de datos de Heroku]], y vuelva a correr las migraciones
