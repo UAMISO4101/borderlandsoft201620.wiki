@@ -70,7 +70,7 @@ Y ya está. Si necesitar administrar la base de datos, lo puede hacer a través 
 ## FAQ
 
 - **Los buildpacks quedaron en diferente orden ¿Cómo hago para cambiar el orden?**
- <br>Ejecute los siguientes comando, y vuelva a ingresarlos
+ <br>Ejecute los siguientes comandos, y vuelva a ingresarlos
   ```
   $ heroku buildpacks:remove heroku/nodejs
   $ heroku buildpacks:remove heroku/python
@@ -81,3 +81,6 @@ Y ya está. Si necesitar administrar la base de datos, lo puede hacer a través 
 
 - **¿Cuáles son las credenciales del super usuario de la base de datos?**
  <br>Las credenciales fueron enviadas por correo electrónico solamente a las personas autorizadas
+
+- **Al ejecutar el script de población de la base de datos presenta errores**
+<br>Descargue los últimos cambios del repositorio con el comando ```git pull``` y vuelva a ejecutar los pasos de la sección [Despliegue](##Despliegue)
