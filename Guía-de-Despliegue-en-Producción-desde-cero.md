@@ -84,3 +84,6 @@ Y ya está. Si necesitar administrar la base de datos, lo puede hacer a través 
 
 - **Al ejecutar el script de población de la base de datos presenta errores**
 <br>Descargue los últimos cambios del repositorio con el comando ```git pull``` y vuelva a ejecutar los pasos de la sección [Despliegue](#despliegue)
+
+- **¿Cómo reinicio la base de datos en Heroku?**
+<br>Siga el paso a paso del artículo [[Reiniciar la base de datos de Heroku]] de la Wiki, descargue los últimos cambios del repositorio y vuelva a ejecutar los pasos de la sección [Despliegue](#despliegue)
