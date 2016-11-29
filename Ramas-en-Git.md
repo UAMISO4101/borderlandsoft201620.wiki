@@ -46,8 +46,7 @@ Seguir este artículo: [Rename a local and remote branch in git](https://multipl
 
 ## Eliminar rama
 ### Online
-Ubicarse en otra rama primero, de lo contrario, remover la rama local también
-You should be in another branch, otherwise, you should remove local too.
+Ubicarse en otra rama primero, de lo contrario, remover la rama local también. El nombre de la rama debe ser el nombre local. Si la rama origen es `origin/mi-rama`, *branch_name* debe ser `mi-rama`
 ```
 $ git push origin --delete [branch_Name]
 ```
