@@ -2,7 +2,7 @@
 
 **BorderlandSoft Team:**<br>
 [jcastrov](https://github.com/jcastrov) | 
-[lstalero21](https://github.com/lstalero21) |
+[lstalero21](https://github.com/lstaleroc) |
 [dhmahecha](https://github.com/dhmahecha) |
 [jwsanabria](https://github.com/jwsanabria) |
 [HalbardHobby](https://github.com/HalbardHobby)
